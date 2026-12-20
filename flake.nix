@@ -60,6 +60,7 @@
       url = "github:uiriansan/SilentSDDM";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nix-crab.url = "path:/home/nuexq/Developer/nix-crab";
   };
 
   outputs =

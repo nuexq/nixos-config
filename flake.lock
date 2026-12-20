@@ -1,5 +1,17 @@
 {
   "nodes": {
+    "accela": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-tAyIIBbqVLP9c1WpUjFUsVYmGdRg6kz4vXqLXXJpPEk=",
+        "type": "file",
+        "url": "https://github.com/ciscosweater/enter-the-wired/releases/download/latest/deps.tar.gz"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/ciscosweater/enter-the-wired/releases/download/latest/deps.tar.gz"
+      }
+    },
     "catppuccin": {
       "inputs": {
         "nixpkgs": [
@@ -17,6 +29,46 @@
       "original": {
         "owner": "catppuccin",
         "repo": "nix",
+        "type": "github"
+      }
+    },
+    "cloudredirect": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-acGcvjmTQHgT79AL96TfPjsYoxGIVrAkrJZ4fJ7cxhg=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/NixOS/nixpkgs/master/COPYING"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/NixOS/nixpkgs/master/COPYING"
+      }
+    },
+    "cloudredirect-cli": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-acGcvjmTQHgT79AL96TfPjsYoxGIVrAkrJZ4fJ7cxhg=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/NixOS/nixpkgs/master/COPYING"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/NixOS/nixpkgs/master/COPYING"
+      }
+    },
+    "cloudredirect-moon": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797569116,
+        "narHash": "sha256-qG4kIMXW28Z2iB309PAWlc/aBWeciWNMN0AvZgRXaLA=",
+        "owner": "swwayps",
+        "repo": "cloudredirect-moon",
+        "rev": "5226d0ce5aa3a45042530470950b2a6d4a530380",
+        "type": "github"
+      },
+      "original": {
+        "owner": "swwayps",
+        "repo": "cloudredirect-moon",
         "type": "github"
       }
     },
@@ -172,6 +224,38 @@
         "type": "github"
       }
     },
+    "luatools-moon": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796773241,
+        "narHash": "sha256-qdqolvF7Wwj1c6tEKqRYQbGhcM0yaEA8moqq8HFeqWA=",
+        "owner": "swwayps",
+        "repo": "luatools-moon",
+        "rev": "b298fda9d81faa5b518ea3b3c7e2ad18ac965e65",
+        "type": "github"
+      },
+      "original": {
+        "owner": "swwayps",
+        "repo": "luatools-moon",
+        "type": "github"
+      }
+    },
+    "lumen": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796773963,
+        "narHash": "sha256-K0692eTRg5O1AGMDv1A8/hZfyFxwp+d3uHWOr630osU=",
+        "owner": "swwayps",
+        "repo": "lumen",
+        "rev": "faa3e2ad57c9a690e2d3bff922a23a4744ca929a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "swwayps",
+        "repo": "lumen",
+        "type": "github"
+      }
+    },
     "niri": {
       "inputs": {
         "niri-stable": "niri-stable",
@@ -230,7 +314,48 @@
         "type": "github"
       }
     },
+    "nix-crab": {
+      "inputs": {
+        "accela": "accela",
+        "cloudredirect": "cloudredirect",
+        "cloudredirect-cli": "cloudredirect-cli",
+        "cloudredirect-moon": "cloudredirect-moon",
+        "luatools-moon": "luatools-moon",
+        "lumen": "lumen",
+        "nix-flatpak": "nix-flatpak",
+        "nixpkgs": "nixpkgs",
+        "sls-steam": "sls-steam",
+        "slsteam-moon": "slsteam-moon",
+        "steamidra": "steamidra",
+        "steamnetsock": "steamnetsock"
+      },
+      "locked": {
+        "lastModified": 1797588250,
+        "narHash": "sha256-UFKtLsHnziHmou5HXzJeFBpSXynexzRS4RxVL6gjBTU=",
+        "path": "/home/nuexq/Developer/nix-crab",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/nuexq/Developer/nix-crab",
+        "type": "path"
+      }
+    },
     "nix-flatpak": {
+      "locked": {
+        "lastModified": 1791644268,
+        "narHash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8=",
+        "owner": "gmodena",
+        "repo": "nix-flatpak",
+        "rev": "02656785ab214fa1c9655f1beaaf0269eeeec2ca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "gmodena",
+        "repo": "nix-flatpak",
+        "type": "github"
+      }
+    },
+    "nix-flatpak_2": {
       "locked": {
         "lastModified": 1791644268,
         "narHash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8=",
@@ -270,7 +395,7 @@
     },
     "nixos-hardware": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
         "lastModified": 1796139414,
@@ -289,15 +414,18 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789546076,
-        "narHash": "sha256-vWkSk5bbfTqdtMoSgD9FshACO8JCvXTFi+3cqEp0mH0=",
-        "rev": "b1b875982b17dabde9b4a37f3e229e74913e6db3",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1074753.b1b875982b17/nixexprs.tar.xz"
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "nixpkgs-lib": {
@@ -348,6 +476,19 @@
       }
     },
     "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1789546076,
+        "narHash": "sha256-vWkSk5bbfTqdtMoSgD9FshACO8JCvXTFi+3cqEp0mH0=",
+        "rev": "b1b875982b17dabde9b4a37f3e229e74913e6db3",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1074753.b1b875982b17/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1796087880,
         "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
@@ -411,10 +552,11 @@
         "catppuccin": "catppuccin",
         "home-manager": "home-manager",
         "niri": "niri",
-        "nix-flatpak": "nix-flatpak",
+        "nix-crab": "nix-crab",
+        "nix-flatpak": "nix-flatpak_2",
         "nix-gaming": "nix-gaming",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": "nixpkgs_2",
+        "nixpkgs": "nixpkgs_3",
         "nur": "nur",
         "rust-overlay": "rust-overlay",
         "serein": "serein",
@@ -506,6 +648,43 @@
         "type": "github"
       }
     },
+    "sls-steam": {
+      "inputs": {
+        "nixpkgs": [
+          "nix-crab",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797531931,
+        "narHash": "sha256-vZYzcPN//40cMKd78L3z2M8gEulTFQ2FuNCUHG0Quh8=",
+        "owner": "AceSLS",
+        "repo": "SLSsteam",
+        "rev": "dc1da3b3c252146ebec2db036516dd6aa7e287d1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AceSLS",
+        "repo": "SLSsteam",
+        "type": "github"
+      }
+    },
+    "slsteam-moon": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796772495,
+        "narHash": "sha256-2+SRvkFJslkFBKPsmmn8W9S9UTmKJa77ZzzEp2vxuUs=",
+        "owner": "swwayps",
+        "repo": "slsteam-moon",
+        "rev": "e2b4dbdb008abf71b4f8b8dea885ef3f0a248ea1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "swwayps",
+        "repo": "slsteam-moon",
+        "type": "github"
+      }
+    },
     "sonora": {
       "inputs": {
         "crane": "crane",
@@ -548,6 +727,30 @@
         "owner": "vicinaehq",
         "repo": "soulver-cpp",
         "type": "github"
+      }
+    },
+    "steamidra": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-UwrSDHRqmUKb6LyJ6cxusF3HbQjfueswbtvE1akpvw4=",
+        "type": "file",
+        "url": "https://api.github.com/repos/Midrags/SFF/tags"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://api.github.com/repos/Midrags/SFF/tags"
+      }
+    },
+    "steamnetsock": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-Tf6UVZ9258zDJlxj/vk1U1MX0A1ShkvsnXW+MXAUZIg=",
+        "type": "file",
+        "url": "https://github.com/yesyes0649/steamnetsock-patch/releases/latest/download/fix.so"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/yesyes0649/steamnetsock-patch/releases/latest/download/fix.so"
       }
     },
     "systems": {

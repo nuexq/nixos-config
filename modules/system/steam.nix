@@ -1,5 +1,8 @@
 { pkgs, inputs, ... }: {
-  imports = [ inputs.nix-gaming.nixosModules.platformOptimizations ];
+  imports = [
+    inputs.nix-gaming.nixosModules.platformOptimizations
+    inputs.nix-crab.nixosModules.default
+  ];
 
   programs = {
     gamemode.enable = true;
@@ -14,13 +17,11 @@
       extraCompatPackages = [ pkgs.proton-ge-bin ];
 
       platformOptimizations.enable = true;
-      package = pkgs.steam.override {
-        extraPkgs =
-          pkgs: with pkgs; [
-            libkrb5
-            keyutils
-          ];
-      };
+
+      extraPackages = with pkgs; [
+        libkrb5
+        keyutils
+      ];
     };
 
     gamescope = {
@@ -36,4 +37,13 @@
   environment.systemPackages = with pkgs; [
     steam-art-manager
   ];
+
+  programs.nix-crab = {
+    slssteam-moon.enable = false;
+
+    cloudredirect = {
+      enable = true;
+      moon.enable = true;
+    };
+  };
 }
