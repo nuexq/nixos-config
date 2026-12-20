@@ -4,10 +4,7 @@ vim.api.nvim_create_autocmd("FileType", {
 	callback = function(args)
 		local lang = vim.treesitter.language.get_lang(args.match) or args.match
 
-		if lang == "" or lang == "alpha" or lang == "latex" then
-			if lang == "latex" then
-				vim.bo.synmaxcol = 3000
-			end
+		if lang == "" or lang == "alpha" then
 			return
 		end
 
@@ -25,4 +22,5 @@ vim.api.nvim_create_autocmd("FileType", {
 vim.filetype.add({
 	extension = { mdx = "mdx" },
 })
+
 vim.treesitter.language.register("markdown", "mdx")
